@@ -1,0 +1,11 @@
+{
+  "source_rows":1067371,
+  "sales_rows":1041670,
+  "identified_sales_rows":805549,
+  "unique_customers":5878,
+  "unique_invoices":40077,
+  "gross_positive_line_revenue_gbp":20972594.5679999962,
+  "date_min":"2009-12-01 07:45:00",
+  "date_max":"2011-12-09 12:50:00",
+  "missing_customer_share":0.22766873
+}
