@@ -6,3 +6,5 @@ venv/
 data/raw/
 .DS_Store
 *.log
+order_summary.txt
+visualization_exercise.png
